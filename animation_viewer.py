@@ -9,12 +9,18 @@ attack = load_image('attack.png') # 3 frames
 
 
 def move_character():
-    pass
+    size = [35, 40, 55, 45, 40, 35, 45, 50, 45, 35]
+
+    start = 0
+    for i in size:
+        clear_canvas()
+        move.clip_draw(start, 0, i, 100, 400, 300, 400, 400)
+        update_canvas()
+        start += i
+        delay(0.1)
 
 
 while True:
     move_character()
-    move.clip_draw(0, 0, 35, 100, 400, 300, 400, 400)
-    update_canvas()
 
 close_canvas()
