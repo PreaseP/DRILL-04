@@ -1,5 +1,7 @@
 from pico2d import *
 
+mag = 500
+
 open_canvas()
 
 move = load_image('move.png')  # 10 frames
@@ -14,7 +16,7 @@ def move_character():
     start = 0
     for frame in size:
         clear_canvas()
-        move.clip_draw(start, 0, frame, 100, 400, 300, 400, 400)
+        move.clip_draw(start, 0, frame, 100, 400, 300, mag, mag)
         update_canvas()
         start += frame
         delay(0.1)
@@ -26,7 +28,7 @@ def jump_character():
     start = 0
     for frame in size:
         clear_canvas()
-        jump.clip_draw(start, 0, frame, 100, 400, 300, 400, 400)
+        jump.clip_draw(start, 0, frame, 100, 400, 300, mag, mag)
         update_canvas()
         start += frame
         delay(0.1)
@@ -35,7 +37,7 @@ def jump_character():
 def ladder_character():
     for frame in range(0, 4):
         clear_canvas()
-        ladder.clip_draw(frame * 35, 0, 35, 100, 400, 300, 400, 400)
+        ladder.clip_draw(frame * 35, 0, 35, 100, 400, 300, mag, mag)
         update_canvas()
         delay(0.1)
 
@@ -46,7 +48,7 @@ def attack_character():
     start = 0
     for frame in size:
         clear_canvas()
-        attack.clip_draw(start, 0, frame, 100, 400, 300, 400, 400)
+        attack.clip_draw(start, 0, frame, 100, 400, 300, mag, mag)
         update_canvas()
         start += frame
         delay(0.1)
