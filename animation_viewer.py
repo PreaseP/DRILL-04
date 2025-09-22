@@ -21,6 +21,8 @@ def move_character():
 
 
 while True:
-    move_character()
+    for i in range(5):
+        move_character()
+    delay(1)
 
 close_canvas()
