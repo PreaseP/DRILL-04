@@ -36,6 +36,7 @@ while True:
     # for i in range(5):
         # move_character()
     # delay(1)
-    jump_character()
-
+    for i in range(5):
+        jump_character()
+    delay(1)
 close_canvas()
