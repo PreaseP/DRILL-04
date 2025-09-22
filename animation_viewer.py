@@ -62,6 +62,7 @@ while True:
     # for i in range(5):
     #     ladder_character()
     # delay(1)
+    for i in range(5):
         attack_character()
-    
+    delay(1)
 close_canvas()
