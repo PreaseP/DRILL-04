@@ -41,7 +41,15 @@ def ladder_character():
 
 
 def attack_character():
-    pass
+    size = [47, 48, 50]
+
+    start = 0
+    for frame in size:
+        clear_canvas()
+        attack.clip_draw(start, 0, frame, 100, 400, 300, 400, 400)
+        update_canvas()
+        start += frame
+        delay(0.1)
 
 
 while True:
