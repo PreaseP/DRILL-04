@@ -33,7 +33,11 @@ def jump_character():
 
 
 def ladder_character():
-    pass
+    for frame in range(0, 4):
+        clear_canvas()
+        ladder.clip_draw(frame * 35, 0, 35, 100, 400, 300, 400, 400)
+        update_canvas()
+        delay(0.1)
 
 
 while True:
