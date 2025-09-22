@@ -21,13 +21,21 @@ def move_character():
 
 
 def jump_character():
-    pass
+    size = [35, 35, 35, 40, 45]
+
+    start = 0
+    for frame in size:
+        clear_canvas()
+        jump.clip_draw(start, 0, frame, 100, 400, 300, 400, 400)
+        update_canvas()
+        start += frame
+        delay(0.1)
 
 
 while True:
-    for i in range(5):
-        move_character()
-    delay(1)
+    # for i in range(5):
+        # move_character()
+    # delay(1)
     jump_character()
 
 close_canvas()
