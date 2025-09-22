@@ -40,6 +40,10 @@ def ladder_character():
         delay(0.1)
 
 
+def attack_character():
+    pass
+
+
 while True:
     # for i in range(5):
     #     move_character()
@@ -47,8 +51,9 @@ while True:
     # for i in range(5):
     #     jump_character()
     # delay(1)
-    for i in range(5):
-        ladder_character()
-    delay(1)
+    # for i in range(5):
+    #     ladder_character()
+    # delay(1)
+        attack_character()
     
 close_canvas()
