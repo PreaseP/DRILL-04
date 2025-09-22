@@ -47,6 +47,8 @@ while True:
     # for i in range(5):
     #     jump_character()
     # delay(1)
-    ladder_character()
+    for i in range(5):
+        ladder_character()
+    delay(1)
     
 close_canvas()
